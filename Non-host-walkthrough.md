@@ -11,8 +11,8 @@ rm -r kraken2-2.0.8-beta
 
 step 2: build nt db for kraken2
 ```bash
-/mnt/rstor/bin/kraken2_2.0.8/kraken2-build \
+/mnt/rstor/SOM_PATH_RXS745U/bin/kraken2_2.0.8/kraken2-build \
   --protein \
   --download-library nt \
-  -db /mnt/projects/SOM_PATH_RXS745U/genome/kraken
+  -db /mnt/rstor/SOM_PATH_RXS745U/genome/kraken
 ```
