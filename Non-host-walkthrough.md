@@ -6,7 +6,9 @@ wget https://github.com/DerrickWood/kraken2/archive/v2.0.8-beta.tar.gz
 tar -xzvf v2.0.8-beta.tar.gz
 cd kraken2-2.0.8-beta
 bash install_kraken2.sh /mnt/rstor/SOM_PATH_RXS745U/bin/kraken2_2.0.8
+cd ..
 rm -r kraken2-2.0.8-beta
+rm v2.0.8-beta.tar.gz
 ```
 
 step 2: build nt db for kraken2
