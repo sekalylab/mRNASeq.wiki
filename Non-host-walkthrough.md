@@ -17,3 +17,4 @@ step 2: build nt db for kraken2
   --download-library nt \
   -db /mnt/rstor/SOM_PATH_RXS745U/genome/kraken
 ```
+Low complexity sequences will be masked using `dustmasker` (from NCBI-blast), insure it is in your bin. 
