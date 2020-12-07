@@ -21,10 +21,10 @@
    This will create AWS CLI credentials valid for 12h (in
    $HOME/.aws/credentials).
    
-5. clone the mRNAseq pipeline
+5. clone the mRNAseq pipeline  
    `git clone https://github.com/sekalylab/mRNASeq.git`  
   
-6. launch the mRNASeq pipeline
+6. launch the mRNASeq pipeline  
    `bash mRNA.preprocess_master.sh -d */mnt/efs/*myDirectoryName*`
    
 7. download the output files on local machines  
