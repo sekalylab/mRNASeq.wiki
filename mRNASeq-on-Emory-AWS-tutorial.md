@@ -1,11 +1,13 @@
 1. connect to Emory VPN (BIG-IP)  
   
-2. FTP FASTQ files on EFS storage  
-   `sftp -i `*`userName`*`.pem `*`username`*`@10.65.122.170`  
-   `cd /mnt/efs`
-   `mkdir *myDirectoryName*`  
-   `cd *myDirectoryName*`  
-   `put *.fq.gz`  
+2. FTP FASTQ files on EFS storage
+<pre>
+   sftp -i <i>userName</i>.pem <i>username</i>@10.65.122.170  
+   cd /mnt/efs
+   mkdir <i>myDirectoryName</i>  
+   cd <i>myDirectoryName</i>  
+   put *.fq.gz  
+</pre>
   
 3. connect to frontend machine  
   `ssh -i *userName*.pem *username*@10.65.122.170`
