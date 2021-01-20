@@ -27,7 +27,7 @@
    `git clone https://github.com/sekalylab/mRNASeq.git`  
   
 6. launch the mRNASeq pipeline  
-   `bash mRNA.preprocess_master.sh -d */mnt/efs/*myDirectoryName*`
+   `bash mRNA.preprocess_master.sh -d /mnt/efs/*myDirectoryName*`
    
 7. download the output files on local machines  
    `sftp -i *userName*.pem *username*@10.65.122.170`  
